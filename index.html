@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>CalculadoraIMC</title>
+
+    <script type="text/javascript">
+        const calculaImc = ()=>{
+            const altura = document.imcForm.elements["altura" ] .value
+            const peso = document.imcForm.elements["peso" ].value
+            
+            const imc = peso / (altura * altura)
+
+                if(imc < 18.5){
+                alert('Você está abaixo do peso')
+                }
+                
+                else if(imc >= 18.5 && imc < 25){
+                    alert('Você está com o peso normal')
+                }
+                else if(imc >= 25 && imc < 29.9){
+                    alert("Você está acima do peso")
+                }
+                else if(imc> 29.9 && imc < 39.9){
+                    alert('Você está obeso')
+                }
+
+                else if(imc >= 39.9){
+                    alert('Você está com obesidade mórbita')
+                }
+                
+
+
+        }
+    </script>
+</head>
+
+<body>
+    <form id="imcForm" name="imcForm" action="#">
+        <label for="altura">Insira a altura</label>
+        <input type="text" id="altura" name="altura">
+                <br>
+
+        <label for="peso">Insisa o peso</label>
+        <input type="text" id="peso" name="peso">
+                <br>
+
+                <input type="submit" value="calcular" onclick="calculaImc()">
+    </form>
+    
+</body>
+</html>
